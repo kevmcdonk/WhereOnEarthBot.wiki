@@ -1,1 +1,34 @@
 # Deployment Guide
+
+The WhereOnEarthBot is mostly set up using an [ARM template](https://docs.microsoft.com/en-us/azure/azure-resource-manager/) to create the assets but before that you need to set up a few IDs.
+
+## Create an App Registration
+
+The first step is to create App Registration in Azure Active Directory and then record the App ID and Secret:
+
+![App Registration](https://www.mcd79.com/assets/images/2019/10/AppRegistrationForWhereOnEarthBot.gif)
+
+## Create a Bing Maps API Key
+To get a Bing Maps Key, follow the instructions [here](https://docs.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key) and then keep hold of the key for a later step.
+
+## Create a Google Places API Key
+* Click on Get Started at https://developers.google.com/places/web-service/intro (you will need to sign in with a Google account)
+* Select the Places API
+
+![Create the Google Places API Key](http://www.mcd79.com/assets/images/2019/07/installing%20the%20bot%204.png)
+
+* Add a project name and agree to the terms of service
+* Sign up to a free account - you will have to enter a debit or credit card but no charges will be made unless account upgraded to full account
+* Keep the API key for later steps.
+
+## Create a Resource Group
+
+In Azure, create an empty Resource Group to use.
+
+![Create resource group](https://www.mcd79.com/assets/images/2019/10/ResourceGroupCreationForWhereOnEarthBot.gif)
+
+## Deploy the template
+
+You can deploy the template using ARM in Visual Studio or with the button below:
+
+[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://azuredeploy.net/)
