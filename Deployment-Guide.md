@@ -32,3 +32,5 @@ In Azure, create an empty Resource Group to use.
 You can deploy the template using ARM in Visual Studio or with the button below:
 
 [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fkevmcdonk%2FWhereOnEarthBot%2Fmaster%2FDailyBingChallengeBotDeployment%2Fazuredeploy.json)
+
+Note that you may have to redeploy after the first one due to the App Service needing to exist for the Key Vault permissions to be set. Currently it can try and create the permissions before the App Service but works after a redeploy.
