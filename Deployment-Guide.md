@@ -10,7 +10,7 @@ For details on what is created, take a look at the [Architecture page](https://g
 
 ## Create an App Registration
 
-The first step is to create App Registration in Azure Active Directory and then record the App ID and Secret:
+The first step is to create App Registration in Azure Active Directory and then record the App ID and Secret, making sure that you select "Accounts in any organizational directory (Any Azure AD directory - Multitenant) and personal Microsoft accounts (e.g. Skype, Xbox)" for the Supported Account Types:
 
 ![App Registration](https://www.mcd79.com/assets/images/2019/10/AppRegistrationForWhereOnEarthBot.gif)
 
