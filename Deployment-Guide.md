@@ -31,4 +31,4 @@ In Azure, create an empty Resource Group to use.
 
 You can deploy the template using ARM in Visual Studio or with the button below:
 
-[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://azuredeploy.net/)
+[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fkevmcdonk%2FWhereOnEarthBot%2Fmaster%2FDailyBingChallengeBotDeployment%2Fazuredeploy.json)
