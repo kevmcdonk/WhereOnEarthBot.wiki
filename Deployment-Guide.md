@@ -6,7 +6,7 @@ The WhereOnEarthBot is mostly set up using an [ARM template](https://docs.micros
 * Create a Resource Group
 * Deploy the template
 
-For details on what is created, take a look at the (Architecture page)[https://github.com/kevmcdonk/WhereOnEarthBot/wiki/Architecture].
+For details on what is created, take a look at the [Architecture page](https://github.com/kevmcdonk/WhereOnEarthBot/wiki/Architecture).
 
 ## Create an App Registration
 
