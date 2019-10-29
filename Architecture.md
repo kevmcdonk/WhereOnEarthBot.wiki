@@ -1,5 +1,3 @@
-# Architecture
-
 The Bot is deployed in to an Azure Web Service and uses Azure Table Storage to retain certain data such as the guesses for each day and the actual results. Three Logic Apps are used to trigger events:
 
 * Start the challenge at 08:45 if not started already
